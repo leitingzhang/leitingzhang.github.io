@@ -30,5 +30,8 @@ main:
   - title: "Gallery"
     url: /gallery/
     
+  - title: "Openings"
+    url: /openings/
+
   - title: "Contact"
     url: /contact/
