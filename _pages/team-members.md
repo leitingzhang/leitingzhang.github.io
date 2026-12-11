@@ -31,10 +31,12 @@ author_profile: true
 {% assign co_phd_students = site.data.team | where: "group", "PhD students" | where: "supervision", "co" %}
 {% include team-members.html members=co_phd_students %}
 
+{% assign masters_students = site.data.team | where: "group", "Master’s students" %}
+{% if masters_students.size > 0 %}
 <h3 class="team-section-title">Master’s students</h3>
 
-{% assign masters_students = site.data.team | where: "group", "Master’s students" %}
 {% include team-members.html members=masters_students %}
+{% endif %}
 
 ## Alumni
 
