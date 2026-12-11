@@ -177,9 +177,6 @@ redirect_from:
       The 3rd International Aqueous Batteries Conference, Hong Kong, China (20 August 2026).
     </li>
     <li>
-      The International Symposium on Frontiers in Chemical Engineering &amp; The 18th Annual Conference of the Global Chinese Chemical Engineering Scholars, Shanghai, China (11 August 2026).
-    </li>
-    <li>
       International Symposium on Beyond Lithium-Ion Batteries 2026 (BeLi26), ETH Zürich, Switzerland (28 June 2026).
     </li>
     <li>
@@ -222,7 +219,7 @@ redirect_from:
       Department of Chemistry – Ångström Laboratory, Uppsala University, Sweden (4 September 2026).
     </li>
     <li>
-      Department of Chemistry and Chemical Engineering, Chalmers University of Technology, Sweden (3 September 2026).
+      Department of Physics and Astronomy, Chalmers University of Technology, Sweden (3 September 2026).
     </li>
     <li>
       State Key Laboratory of Precision Blasting, Jianghan University, China (17 August 2026).
