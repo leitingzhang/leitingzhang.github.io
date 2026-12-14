@@ -13,7 +13,7 @@ author_profile: true
      Use <strong> for author emphasis and journals, <em> for volumes and italic terms. -->
 <ol reversed>
   <li>
-    <strong>Zhang, L.*</strong> From Solid Electrolyte Interphase to Liquid Electrolyte Interphase in Aqueous Zinc Batteries, <strong>Sci. Bull.</strong> 2026.
+    <strong>Zhang, L.*</strong> From Solid Electrolyte Interphase to Liquid Electrolyte Interphase in Aqueous Zinc Batteries, <strong>Sci. Bull.</strong> Published online 22 October 2026.
     <a href="https://doi.org/10.1016/j.scib.2026.10.050">https://doi.org/10.1016/j.scib.2026.10.050</a>.
   </li>
   <li>
